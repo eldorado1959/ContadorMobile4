@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <title>📷 Contador de Parafusos</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <h1>📷 Contador de Parafusos</h1>
+
+  <video id="video" autoplay playsinline muted></video>
+
+  <button id="capture">📸 Capturar e Contar</button>
+
+  <p id="resultado">Aguardando captura...</p>
+
+  <canvas id="canvas"></canvas>
+
+  <!-- OpenCV PRIMEIRO, SEM async -->
+  <script src="https://docs.opencv.org/4.x/opencv.js"></script>
+
+  <!-- Seu script -->
+  <script src="script.js"></script>
+
+</body>
+</html>
